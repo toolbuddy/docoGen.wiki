@@ -1,0 +1,1 @@
+Just like normal json format file.
