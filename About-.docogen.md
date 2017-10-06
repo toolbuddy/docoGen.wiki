@@ -1,5 +1,7 @@
 # How to use?
-- 
+- You can put several docogen under your project (anywhere under your project directory).
+- And then using the code in [`README.md`](https://github.com/toolbuddy/docogen/blob/master/README.md) to import `docogen` and generate your beautiful document.
+- Hardly need to learn the format of `LaTeX` !
 
 # Format of .docogen
 ```js
