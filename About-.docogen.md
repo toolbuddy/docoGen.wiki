@@ -41,6 +41,7 @@
                         table: table support (not support yet)
                         formula: Math equation/formula (not support yet)
                         code: code block (not support yet)
+                        url: [web] restful api usage (not support yet)
                     */
                     data: [ // the body of content
                     // normal text & none type
