@@ -1,9 +1,18 @@
 # Outline
-- [How to use](https://github.com/toolbuddy/docogen/wiki/About-.docogen#how-to-use)
+- [How to use?](https://github.com/toolbuddy/docogen/wiki/About-.docogen#how-to-use)
+- [What docogen can do?]()
 - [Docogen Editor](https://github.com/toolbuddy/docogen/wiki/About-.docogen#docogen-editor)
 - [Overview of .docogen format](https://github.com/toolbuddy/docogen/wiki/About-.docogen#overview-of-docogen-format)
 - [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
 - [Optional(Extendable) Structure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#optional-structure)
+- [Detail of article]()
+    - [priority]()
+    - [content]()
+        - [none]()
+        - [text]()
+        - [list]()
+    - [figure]()
+    - [subarticle]
 
 # How to use?
 - You can put `several docogen files` under your project (anywhere under your project directory).
