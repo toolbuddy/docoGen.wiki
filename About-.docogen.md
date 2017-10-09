@@ -1,6 +1,6 @@
 # Outline
 - [How to use?](https://github.com/toolbuddy/docogen/wiki/About-.docogen#how-to-use)
-- [What docogen can do?]()
+- [What docogen can do?](https://github.com/toolbuddy/docogen/wiki/About-.docogen#what-can-docogen-do)
 - [Docogen Editor](https://github.com/toolbuddy/docogen/wiki/About-.docogen#docogen-editor)
 - [Overview of .docogen format](https://github.com/toolbuddy/docogen/wiki/About-.docogen#overview-of-docogen-format)
 - [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
@@ -12,7 +12,7 @@
         - [text]()
         - [list]()
     - [figure]()
-    - [subarticle]
+    - [subarticle]()
 
 # How to use?
 - You can put `several docogen files` under your project (anywhere under your project directory).
@@ -20,7 +20,7 @@
 - Hardly need to learn the format of `LaTeX` !
 
 # What can docogen do?
-
+- User only need to write the configure files(`*.docogen`), and then the `docogen` program will gather all and parse to `latex`, `md`, even `website` for your project/product.
 
 # Docogen Editor
 - Helper tool to let user more easier edit the docogen file.
@@ -138,3 +138,11 @@
     - `article`: different kinds of content.
     - `reference`: using `\\cite{...(reference_name)}` in the content and then can use reference! And you can put your reference in any docogen file.
 
+# Detail of article
+    ## priority
+    ## content
+        ### none
+        ### text
+        ### list
+    ## figure
+    ## subarticle
