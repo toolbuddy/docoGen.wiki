@@ -1,9 +1,21 @@
+# Outline
+- [How to use](https://github.com/toolbuddy/docogen/wiki/About-.docogen#how-to-use)
+- [Docogen Editor](https://github.com/toolbuddy/docogen/wiki/About-.docogen#docogen-editor)
+- [Overview of .docogen format](https://github.com/toolbuddy/docogen/wiki/About-.docogen#overview-of-.docogen-format)
+
+
 # How to use?
-- You can put several docogen under your project (anywhere under your project directory).
+- You can put `several docogen files` under your project (anywhere under your project directory).
 - And then using the code in [`README.md`](https://github.com/toolbuddy/docogen/blob/master/README.md) to import `docogen` and generate your beautiful document.
 - Hardly need to learn the format of `LaTeX` !
 
-# Format of .docogen
+# Docogen Editor
+- Helper tool to let user more easier edit the docogen file.
+- [Source code(ongoing)](https://github.com/toolbuddy/docogen-editor)
+    - Built by electron, easy to work on multiple platforms.
+    - Using GUI interface to let user generate the `.docogen` files.
+
+# Overview of .docogen format
 ```js
 {
     title: "",
@@ -94,3 +106,14 @@
     ]
 }
 ```
+
+# Main structure of `.docogen`
+- If you have multiple docogen files, only one file need to include this structure.
+- Elements of Main structure
+    - `title`: the big title of generated paper.
+    - `options`: some optional configuration of generating work.
+        - `type`: the type of LaTeX paper.
+    - `author`: the author/collaborator of this paper.
+    - `abstract`: some words/sentences of this paper.
+    - `article[optional]`
+    - `reference[optional]`
