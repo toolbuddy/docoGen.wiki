@@ -6,13 +6,13 @@
 - [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
 - [Optional(Extendable) Structure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#optional-structure)
 - [Detail of article](https://github.com/toolbuddy/docogen/wiki/About-.docogen#detail-of-article)
-    - [priority]()
-    - [content]()
-        - [none]()
-        - [text]()
-        - [list]()
-    - [figure]()
-    - [subarticle]()
+    - [priority](https://github.com/toolbuddy/docogen/wiki/About-.docogen#priority)
+    - [content](https://github.com/toolbuddy/docogen/wiki/About-.docogen#content)
+        - [none](https://github.com/toolbuddy/docogen/wiki/About-.docogen#none)
+        - [text](https://github.com/toolbuddy/docogen/wiki/About-.docogen#text)
+        - [list](https://github.com/toolbuddy/docogen/wiki/About-.docogen#list)
+    - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
+    - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
 # How to use?
 - You can put `several docogen files` under your project (anywhere under your project directory).
