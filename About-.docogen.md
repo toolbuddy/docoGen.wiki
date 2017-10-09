@@ -155,7 +155,30 @@
 ### none
 * `none`: only enlarge the `name` field, and then append the `data[...].info`(text) ( in `data`(array) ) under this title.
 ### text
-* `text`
+* `text`: just set the `name` field on first line, and do the same thing as `none` type.
 ### list
+* `list`: here comes the format of list 
+     * Each `name` represent as one item of list, and in the same array will in same layer of list structure.
+     * If one list item have the subitems of it, just using the same structure in `subitems`. Otherwise, don't need to add `subitems` field.
+     * e.g. 
+     ```
+     {
+         name: "List 1",
+         subitems: []
+     },{
+         name: "List 2"
+     }
+     ```
 ## figure
+* This `figure`(array) field let you put your image/figure to support your thesis/argument.
+* The format have:
+```
+{
+    path: "absolute path of your image",
+    align: "the alignment method of your image",
+    size: "the size of your image"
+},{...} 
+```
 ## subarticle
+* If your article still want to discuss more deeper, then just add the same structure introduced above in this field, and the docogen will put it into subsection and go on.
+* subarticle of subarticle is available too!
