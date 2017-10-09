@@ -19,6 +19,9 @@
 - And then using the code in [`README.md`](https://github.com/toolbuddy/docogen/blob/master/README.md) to import `docogen` and generate your beautiful document.
 - Hardly need to learn the format of `LaTeX` !
 
+# What can docogen do?
+
+
 # Docogen Editor
 - Helper tool to let user more easier edit the docogen file.
 - [Source code(ongoing)](https://github.com/toolbuddy/docogen-editor)
