@@ -1,8 +1,9 @@
 # Outline
 - [How to use](https://github.com/toolbuddy/docogen/wiki/About-.docogen#how-to-use)
 - [Docogen Editor](https://github.com/toolbuddy/docogen/wiki/About-.docogen#docogen-editor)
-- [Overview of .docogen format](https://github.com/toolbuddy/docogen/wiki/About-.docogen#overview-of-.docogen-format)
-
+- [Overview of .docogen format](https://github.com/toolbuddy/docogen/wiki/About-.docogen#overview-of-docogen-format)
+- [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
+- [Optional(Extendable) Structure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#optional-structure)
 
 # How to use?
 - You can put `several docogen files` under your project (anywhere under your project directory).
@@ -117,3 +118,11 @@
     - `abstract`: some words/sentences of this paper.
     - `article[optional]`
     - `reference[optional]`
+
+# Optional structure 
+- Those elements can be placed at any docogen file under your project.
+- When using module `docogen` to generate document page/pdf, the docogen system will collect and merge all the docogen files, and using `priority` in your `article` to sort those merged article.
+- Elements of Optional structure
+    - `article`: different kinds of content.
+    - `reference`: using `\\cite{...(reference_name)}` in the content and then can use reference! And you can put your reference in any docogen file.
+
