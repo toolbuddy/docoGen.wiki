@@ -5,7 +5,7 @@
 - [Overview of .docogen format](https://github.com/toolbuddy/docogen/wiki/About-.docogen#overview-of-docogen-format)
 - [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
 - [Optional(Extendable) Structure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#optional-structure)
-- [Detail of article]()
+- [Detail of article](https://github.com/toolbuddy/docogen/wiki/About-.docogen#detail-of-article)
     - [priority]()
     - [content]()
         - [none]()
@@ -139,10 +139,10 @@
     - `reference`: using `\\cite{...(reference_name)}` in the content and then can use reference! And you can put your reference in any docogen file.
 
 # Detail of article
-    ## priority
-    ## content
-        ### none
-        ### text
-        ### list
-    ## figure
-    ## subarticle
+## priority
+## content
+### none
+### text
+### list
+## figure
+## subarticle
