@@ -6,6 +6,7 @@
 - [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
 - [Optional(Extendable) Structure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#optional-structure)
 - [Detail of article](https://github.com/toolbuddy/docogen/wiki/About-.docogen#detail-of-article)
+    - [title](https://github.com/toolbuddy/docogen/wiki/About-.docogen#title)
     - [priority](https://github.com/toolbuddy/docogen/wiki/About-.docogen#priority)
     - [content](https://github.com/toolbuddy/docogen/wiki/About-.docogen#content)
         - [none](https://github.com/toolbuddy/docogen/wiki/About-.docogen#none)
@@ -139,10 +140,22 @@
     - `reference`: using `\\cite{...(reference_name)}` in the content and then can use reference! And you can put your reference in any docogen file.
 
 # Detail of article
+* In this section, we will show you the functionality of each field in docogen.
+* And it will continuously being modified, updated.
+## title
+* Title of this article.
 ## priority
+* Because we support user using multiple docogen files at once, so we create priority to represent the order of article.
+* The priority order can range from negative number to positive number, like `-3` ~ `10` (e.g. maximum article number = 14)
 ## content
+* Each `article` element will store the main data/info object in `content` field.
+* Have `name` field to specify the title of this content.
+* And put the data object into `data` field, using `type` field to decide which storage format of `data` field would be.
+* Next, we will discuss `type` of content.
 ### none
+* `none`: only enlarge the `name` field, and then append the `data[...].info`(text) ( in `data`(array) ) under this title.
 ### text
+* `text`
 ### list
 ## figure
 ## subarticle
