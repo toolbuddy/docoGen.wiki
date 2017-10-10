@@ -195,6 +195,12 @@
 ### table
 (not support yet)
 - using our table style. 
+- the necessary attributes:
+    - column size(by the length of data)
+    - table name
+    - column title
+    - each column value
+- need to specify the column size.
 ```
 {
     name: "content title",
