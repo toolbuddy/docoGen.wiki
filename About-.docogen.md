@@ -12,6 +12,9 @@
         - [none](https://github.com/toolbuddy/docogen/wiki/About-.docogen#none)
         - [text](https://github.com/toolbuddy/docogen/wiki/About-.docogen#text)
         - [list](https://github.com/toolbuddy/docogen/wiki/About-.docogen#list)
+        - [table](https://github.com/toolbuddy/docogen/wiki/About-.docogen#table)
+        - [formula](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
+        - [code](https://github.com/toolbuddy/docogen/wiki/About-.docogen#code)
     - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
     - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
@@ -154,8 +157,28 @@
 * Next, we will discuss `type` of content.
 ### none
 * `none`: only enlarge the `name` field, and then append the `data[...].info`(text) ( in `data`(array) ) under this title.
+```js
+// content with "none"
+{
+    name: "content title",
+    type: "none",
+    data: [
+        { info: "your word here" }
+    ]
+}
+```
 ### text
-* `text`: just set the `name` field on first line (with unordered list bullet), and do the same thing as `none` type.
+* `text`: Treat as unordered list in LaTeX, and each `data[...].info` equal to an item in this part of content.
+```js
+// content with "text" (almost same as "none" type)
+{
+    name: "content title",
+    type: "text",
+    data: [
+        { info: "your word here" }
+    ]
+}
+```
 ### list
 * `list`: here comes the format of list 
      * Each `name` represent as one item of list, and in the same array will in same layer of list structure.
@@ -169,6 +192,15 @@
          name: "List 2"
      }
      ```
+### table
+(not support yet)
+
+### formula
+(not support yet)
+
+### code
+(not support yet)
+
 ## figure
 * This `figure`(array) field let you put your image/figure to support your thesis/argument.
 * The format have:
