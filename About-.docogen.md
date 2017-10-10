@@ -155,7 +155,7 @@
 ### none
 * `none`: only enlarge the `name` field, and then append the `data[...].info`(text) ( in `data`(array) ) under this title.
 ### text
-* `text`: just set the `name` field on first line, and do the same thing as `none` type.
+* `text`: just set the `name` field on first line (with unordered list bullet), and do the same thing as `none` type.
 ### list
 * `list`: here comes the format of list 
      * Each `name` represent as one item of list, and in the same array will in same layer of list structure.
