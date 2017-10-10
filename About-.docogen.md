@@ -214,8 +214,7 @@
 ```
 
 ### formula
-(not support yet)
-- support `info`, `inline` and `display` 3 type.
+- support `info`, `inline`, `display` and `equation` 4 categories.
     - `info`: normal words
     - `inline`: inline mode of mathematic representation.
     - `display`: display mode of mathematic representation.
