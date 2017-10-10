@@ -219,14 +219,16 @@
     - `info`: normal words
     - `inline`: inline mode of mathematic representation.
     - `display`: display mode of mathematic representation.
+    - `equation`: enclose by {equation} tag.
 ```
 {
     name: "content title",
     type: "formula",
     data: [
-        { info: "normal sentence(can have math tag, e.g. \(x^2 + y^2 = z^2\) )" },
+        { info: "normal sentence(doesn't contain any mathmetic equation)" },
         { inline: "math equation(with "( )"), e.g. \(x^2 + y^2 = z^2\) },
         { display: "math equation(with "[ ]"), e.g. \[ x^n + y^n = z^n \])" },
+        { equation: "math equation(which will be enclose by \begin{equation} tag)" },
     ]
 }
 ```
