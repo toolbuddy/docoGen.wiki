@@ -197,6 +197,22 @@
 
 ### formula
 (not support yet)
+- support `info` and `eq` 2 field
+    - `info`: inline mode
+    - `eq`: display mode 
+```
+{
+    name: "content title",
+    type: "formula",
+    data: [
+        { info: "normal sentence(can have math tag, e.g. \(x^2 + y^2 = z^2\) )" },
+        { 
+            info: "",
+            eq: "equation formula(e.g. \[ x^n + y^n = z^n \])"
+        }
+    ]
+}
+```
 
 ### code
 (not support yet)
