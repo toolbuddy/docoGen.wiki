@@ -194,6 +194,18 @@
      ```
 ### table
 (not support yet)
+- using our table style. 
+```
+{
+    name: "content title",
+    type: "table",
+    data: [
+        { 
+             
+        }
+    ]
+}
+```
 
 ### formula
 (not support yet)
