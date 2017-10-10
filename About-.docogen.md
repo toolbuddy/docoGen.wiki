@@ -193,13 +193,12 @@
      }
      ```
 ### table
-(not support yet)
 - using our table style. 
 - the necessary attributes:
     - column size(by the length of data)
     - table name
     - column title
-    - each column value
+    - each column value(array)
 - need to specify the column size.
 ```
 {
@@ -207,8 +206,10 @@
     type: "table",
     data: [
         { 
-             
-        }
+             title: "Col 1 title",
+             value: [ "Col-1-value1", "Col-1-value2", "Col-1-value3" ]
+        },
+        { ... }
     ]
 }
 ```
