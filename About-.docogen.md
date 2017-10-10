@@ -199,7 +199,6 @@
     - table name
     - column title
     - each column value(array)
-- need to specify the column size.
 ```
 {
     name: "content title",
