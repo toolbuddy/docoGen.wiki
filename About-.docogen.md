@@ -185,9 +185,9 @@
 ### table
 - using our table style. 
 - the necessary attributes:
-    - column size(by the length of data)
-    - table name
-    - column title
+    - column name
+    - colum size(by the length of data)
+    - tablen title
     - each column value(array)
 ```
 {
@@ -209,6 +209,7 @@
     - `inline`: inline mode of mathematic representation.
     - `display`: display mode of mathematic representation.
     - `equation`: enclose by {equation} tag.
+- you can also merge those field together (any combination with 4 type) within one block, and it will be in the order of `info` -> `inline` -> `display` -> `equation`.
 ```
 {
     name: "content title",
@@ -218,6 +219,11 @@
         { inline: "math equation(with "( )"), e.g. \(x^2 + y^2 = z^2\) },
         { display: "math equation(with "[ ]"), e.g. \[ x^n + y^n = z^n \])" },
         { equation: "math equation(which will be enclose by \begin{equation} tag)" },
+        // Merged format -> 
+        {
+           info: ...,
+           display: ...
+        }
     ]
 }
 ```
