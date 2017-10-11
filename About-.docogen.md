@@ -18,6 +18,8 @@
     - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
     - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
+***
+
 # How to use?
 - You can put `several docogen files` under your project (anywhere under your project directory).
 - And then using the code in [`README.md`](https://github.com/toolbuddy/docogen/blob/master/README.md) to import `docogen` and generate your beautiful document.
@@ -140,6 +142,9 @@
 ## priority
 * Because we support user using multiple docogen files at once, so we create priority to represent the order of article.
 * The priority order can range from negative number to positive number, like `-3` ~ `10` (e.g. maximum article number = 14)
+
+***
+
 ## content
 * Each `article` element will store the main data/info object in `content` field.
 * Have `name` field to specify the title of this content.
@@ -251,6 +256,8 @@
     ]
 }
 ```
+
+***
 
 ## figure
 * This `figure`(array) field let you put your image/figure to support your thesis/argument.
