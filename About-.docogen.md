@@ -21,6 +21,7 @@
 # How to use?
 - You can put `several docogen files` under your project (anywhere under your project directory).
 - And then using the code in [`README.md`](https://github.com/toolbuddy/docogen/blob/master/README.md) to import `docogen` and generate your beautiful document.
+- Or you can see the [testbed here](https://github.com/toolbuddy/docogen/tree/master/test) with complete result and docogen script!
 - Hardly need to learn the format of `LaTeX` !
 
 # What can docogen do?
