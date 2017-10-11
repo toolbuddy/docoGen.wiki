@@ -233,7 +233,28 @@
 ```
 
 ### code
-(not support yet)
+- support 2 type of format, if you want to include a large example, you can use `src` field; And if you just want to show a small instance, you can use `raw` field. (See the example down below)
+```
+{
+    name: "content title",
+    type: "code",
+    data: [
+        { 
+             // Type 1
+             lang: "your language (e.g. C, C++, matlab, ... etc)",
+             caption: "your caption about the following instance",
+             src: "the absolute path to your code"
+        },
+        { 
+             // Type 2
+             lang: "your language (e.g. C, C++, matlab, ... etc)",
+             caption: "your caption about the following instance",
+             raw: "put your code content directly"
+        },
+        { ... }
+    ]
+}
+```
 
 ## figure
 * This `figure`(array) field let you put your image/figure to support your thesis/argument.
