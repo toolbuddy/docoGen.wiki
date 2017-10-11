@@ -71,7 +71,7 @@
                         table: table support 
                         formula: Math equation/formula 
                         code: code block 
-                        url: [web] restful api usage (not support yet)
+                        // website will base on existed structure to generate!
                     */
                     data: [ // the body of content
                         { ... }
