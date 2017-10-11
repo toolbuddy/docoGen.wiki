@@ -68,24 +68,13 @@
                         text : normal text
                         none : normal text ( without "subsection" , "section" on its title ) 
                         list: list structure
-                        table: table support (not support yet)
-                        formula: Math equation/formula (not support yet)
-                        code: code block (not support yet)
+                        table: table support 
+                        formula: Math equation/formula 
+                        code: code block 
                         url: [web] restful api usage (not support yet)
                     */
                     data: [ // the body of content
-                    // normal text & none type
-                        {
-                            info: "" // each pieces of words
-                        }
-                    // list structure 
-                        {
-                            name: "", // list item object
-                            subitems: [ // sub structure
-                                name: "",
-                                subitems: {... } 
-                            ]
-                        }
+                        { ... }
                     ],
                     figure: [  // image support
                         {
