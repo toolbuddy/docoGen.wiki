@@ -122,8 +122,42 @@
     - `title`: the big title of generated paper.
     - `options`: some optional configuration of generating work.
         - `type`: the type of LaTeX paper.
+    ```js
+    {
+    ...
+        /* only used in LaTeX */
+        options: [
+            type: "article"
+            , ...
+        ]
+    }
+    ```
     - `author`: the author/collaborator of this paper.
+    ```js
+    {
+    ...
+        author: [
+            {
+                name: "author 1",
+                email: "...",
+                phone: "...",
+                website: "..."
+            }, ...
+        ]
+    }
+    ```
     - `abstract`: some words/sentences of this paper.
+    ```js
+    {
+    ...
+        /* using string array */
+        abstract: [
+            "sentence 1"
+            ,"sentence 2"
+            , ...
+        ]
+    }
+    ```
     - `article[optional]`
     - `reference[optional]`
 
