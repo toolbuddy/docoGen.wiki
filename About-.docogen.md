@@ -16,6 +16,7 @@
         - [formula](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
         - [code](https://github.com/toolbuddy/docogen/wiki/About-.docogen#code)
         - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
+        - [web-restful-api](https://github.com/toolbuddy/docogen/wiki/About-.docogen#web-restful-api)
     - [figure(outside)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure-outside)
     - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
@@ -304,6 +305,26 @@
             align: "alignment method of your image",
             size: "size of your image",
             caption: "caption of image/figure"
+        }, { ... }
+    ]
+}
+```
+
+### web-restful-api
+* Web extension support
+```
+{
+    name: "Restful api support",
+    type: "web-restful-api",
+    data: [
+        {
+            method: "GET/POST",
+            usage: "usage of this url/function",
+            url: "api url goes here(e.g. http://...)",
+            description: "detail of this url/function",
+            field: [ { name: "parameter field name", type: "parameter data type"}, ... ],
+            error: [ "error msg 1", "error msg 2", ... ],
+            success: [ "success msg 1", "success msg 2", ... ],
         }, { ... }
     ]
 }
