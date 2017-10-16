@@ -15,7 +15,7 @@
         - [table](https://github.com/toolbuddy/docogen/wiki/About-.docogen#table)
         - [formula](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
         - [code](https://github.com/toolbuddy/docogen/wiki/About-.docogen#code)
-    - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
+        - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
     - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
 ***
@@ -290,19 +290,26 @@
     ]
 }
 ```
-
-***
-
-## figure
+### figure (fixing, move into content)
 * This `figure`(array) field let you put your image/figure to support your thesis/argument.
 * The format have:
 ```
 {
-    path: "absolute path of your image",
-    align: "the alignment method of your image",
-    size: "the size of your image"
-},{...} 
+    name: "title image/figure",
+    type: "figure",
+    data: [
+        {
+            path: "absolute path of your image",
+            align: "alignment method of your image",
+            size: "size of your image",
+            caption: "caption of image/figure"
+        }, { ... }
+    ]
+}
 ```
+
+***
+
 ## subarticle
 * If your article still want to discuss more deeper, then just add the same structure introduced above in this field, and the docogen will put it into subsection and go on.
 * subarticle of subarticle is available too!
