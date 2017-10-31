@@ -6,4 +6,8 @@ Welcome to the docogen wiki!
 
 ## [Tool](https://github.com/toolbuddy/docogen/wiki/Tool)
 
+## [ScreenShot](https://github.com/toolbuddy/docogen/wiki/Screenshot)
+
+## [Contact us](https://github.com/toolbuddy/docogen/wiki/Contact)
+
 ## [FAQ](https://github.com/toolbuddy/docogen/wiki/FAQ)
