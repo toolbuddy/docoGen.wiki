@@ -18,7 +18,7 @@
 * (wait until beta version release!)
 
 
-# Example of docoGen
+# Run DocoGen in your code
 * You can see the `example/` directory in the repository. (the demo to use docoGen in your computer)
 * An example on Linux platform.
 * First run will take a few minutes to install the LaTeX packages.
