@@ -7,9 +7,23 @@
     sudo apt update
     sudo apt install miktex
     ```
+   * ***Or Linux User can run the script: `bash install_dep.sh` in the root of repository to install all the dependency.***
+
+
 
 2. Download [`node.js`](https://nodejs.org/en/) on your working environment.
 3. And then using example in `README.md` and `test/` to test the result !
 
 # Using docogen editor
 * (wait until beta version release!)
+
+
+# Example of docoGen
+* You can see the `example/` directory in the repository. (the demo to use docoGen in your computer)
+* An example on Linux platform.
+* First run will take a few minutes to install the LaTeX packages.
+
+> Notice: 
+> 
+> 1. Linux can't support Chinese package! 
+> 2. Image path is absolutely!
