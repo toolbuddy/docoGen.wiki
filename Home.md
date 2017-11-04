@@ -4,6 +4,8 @@ Welcome to the docogen wiki!
 
 ## [About docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen)
 
+## [System Architecture](https://github.com/toolbuddy/docoGen/wiki/System-Architecture)
+
 ## [Tool](https://github.com/toolbuddy/docogen/wiki/Tool)
 
 ## [ScreenShot](https://github.com/toolbuddy/docogen/wiki/Screenshot)
