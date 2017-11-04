@@ -3,7 +3,7 @@
 
 # More detail of each module
 * [docoGen](#docogen)
-* [docoGen-html-ui](#dcogen-html-ui)
+* [docoGen-WebUI](#dcogen-webui)
 * [docoGen-fromgit](#docogen-fromgit)
 
 
@@ -12,7 +12,7 @@
 
 (image Working)
 
-## docoGen-html-ui
+## docoGen-webui
 * Module of generating static html.
 
 (image Working)
