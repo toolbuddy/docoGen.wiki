@@ -26,4 +26,4 @@
 > Notice: 
 > 
 > 1. Linux can't support Chinese package! 
-> 2. Image path is absolutely!
+> 2. Image path is now support absolutive/relative! (See more in [issue #3](https://github.com/toolbuddy/docoGen/issues/3))
