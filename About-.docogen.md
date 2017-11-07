@@ -295,6 +295,11 @@
 ```
 ### figure
 * This `figure`(array) field let you put your image/figure to support your thesis/argument.
+* Absolutive/Relative Support. (On windows, pdfLaTeX need absolutive path; So in docoGen engine, we will do that for you)
+* flag: `rel/abs`
+* Need to set the flag (default value is `rel`, if this field left blank)
+    * If flag is `abs`, we will directly use the `path` (without path resolving)
+    * If flag is `rel`, we will ***base on the script location*** and do the path resolving.
 * The format have:
 ```
 {
@@ -303,6 +308,7 @@
     data: [
         {
             path: "absolute path of your image",
+            flag: "abs/rel",
             align: "alignment method of your image",
             size: "size of your image",
             caption: "caption of image/figure"
@@ -341,6 +347,7 @@
     figure: [
         {
             path: "absolute path of your image",
+            flag: "abs/rel",
             align: "alignment method of your image",
             size: "size of your image",
             caption: "caption of image/figure"
