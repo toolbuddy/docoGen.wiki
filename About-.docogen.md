@@ -48,6 +48,7 @@
         {
             name: "",
             email: "",
+            org: "",
             phone: "",
             website: ""
         }
