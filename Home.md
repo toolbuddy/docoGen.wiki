@@ -1,5 +1,5 @@
 Welcome to the docoGen wiki !
-Click the Link of title to see detail !
+Click the **Link of title** to see *detail* !
 
 ## [Getting Started](https://github.com/toolbuddy/docogen/wiki/Getting-Started)
 Installation & Dependencies of docoGen.
