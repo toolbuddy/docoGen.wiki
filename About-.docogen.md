@@ -30,6 +30,9 @@
 
 # What can docogen do?
 - User only need to write the configure files(`*.docogen`), and then the `docogen` program will gather all and parse to `latex`, `md`, even `website` for your project/product.
+- ***`.docogen` has the same format of `.json`, you can edit a `.json` files first, and then change files extension to `.docogen`***
+- docoGen support **multiple** docoGen scripts! Only need to have one main script which contains main structure, and the other can be separated scripts which contain article(See the structure below!), which is more readable!
+- You only need to specify the directory to docoGen, and system will generate those document for you!
 
 # Docogen Editor
 - Helper tool to let user more easier edit the docogen file.
