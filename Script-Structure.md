@@ -15,11 +15,12 @@
         - [web-restful-api](https://github.com/toolbuddy/docogen/wiki/About-.docogen#web-restful-api)
     - [figure(outside)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure-outside)
     - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
-
+- [Markdown format](#markdown)
 ---
 
 # Overview
 * docoGen structure is formed by `JSON`, and has its special file extension called `.docogen`
+* Lately before version `0.1.0`, we support `markdown` format to generate LaTeX, too!
 * Simply can separate to 2 parts: `Main Structure` and `Optional Structure` 
 * And we will discuss each part in the following chapter.
 ```js
@@ -273,3 +274,9 @@
 ## subarticle
 * If your article still want to discuss more deeper, then just add the same structure introduced above in this field, and the docogen will put it into subsection and go on.
 * subarticle of subarticle is available too!
+
+---
+
+# Markdown
+* Support user to write markdown format instead edit `.docogen` with JSON.
+* And the format in markdown you can see in example [here(preview with markdown)](https://github.com/toolbuddy/docoGen/blob/master/test/md-script/example.md),[raw version](https://raw.githubusercontent.com/toolbuddy/docoGen/master/test/md-script/example.md).
