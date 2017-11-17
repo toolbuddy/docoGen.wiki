@@ -1,4 +1,4 @@
-# [Support function](https://github.com/toolbuddy/docoGen/blob/master/test/README.md) of docoGen
+# [Support function](https://github.com/toolbuddy/docoGen/tree/master/test) of docoGen
 Click the link to see latest support!
 
 
