@@ -1,23 +1,14 @@
-Welcome to the docoGen wiki !
-Click the **Link of title** to see *detail* !
+# What is docoGen?
+docoGen is an open source project for convenient and widely used in document generation. Just write down your content in JSON format, then it will generate the general format, e.g., PDF for LaTex or web page.
 
-## [Getting Started](https://github.com/toolbuddy/docogen/wiki/Getting-Started)
-Installation & Dependencies of docoGen.
+# What can docoGen do?
+- User only need to write the configure files(`*.docogen`), and then the `docogen` program will gather all and parse to `latex`, `md`, even `website` for your project/product.
+- ***`.docogen` script has the same format of `.json`, you can edit a `.json` files first, and then change files extension to `.docogen`***
+- docoGen support **multiple** docoGen scripts! Only need to have one main script which contains main structure, and the other can be separated scripts which contain article(See the structure below!), which is more readable!
+- You only need to specify the directory to docoGen and put the `.docogen` scripts anywhere under this directory, and system will generate those document for you!
 
-## [About docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen)
-The script & the detail format be used in docoGen.
-
-## [System Architecture](https://github.com/toolbuddy/docoGen/wiki/System-Architecture)
-How does docoGen work
-
-## [Tool](https://github.com/toolbuddy/docogen/wiki/Tool)
-Some useful tool for docoGen.
-
-## [ScreenShot](https://github.com/toolbuddy/docogen/wiki/Screenshot)
-Demo 
-
-## [Contact us](https://github.com/toolbuddy/docogen/wiki/Contact)
-Join us!
-
-## [FAQ](https://github.com/toolbuddy/docogen/wiki/FAQ)
-Some problem when you use docoGen.
+# How to use?
+- You can put `several docogen files` under your project (anywhere under your project directory).
+- And then using the code in [`README.md`](https://github.com/toolbuddy/docogen/blob/master/README.md) to import `docogen` and generate your beautiful document.
+- Or you can see the [testbed here](https://github.com/toolbuddy/docogen/tree/master/test) with complete result and docogen script!
+- Hardly need to learn the format of `LaTeX` !
