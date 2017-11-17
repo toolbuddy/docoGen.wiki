@@ -27,10 +27,10 @@
     {
     ...
         /* only used in LaTeX */
-        options: [
+        options: {
             type: "article"
             , ...
-        ]
+        }
     }
     ```
     - `author`: the author/collaborator of this paper.
