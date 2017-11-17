@@ -6,7 +6,8 @@
 * DocoGen Architecture
     * [[Modules of docoGen]]
     * [[Templates of docoGen]]
-    * [[Script Structure]]
+    * [[Script Structure - json]]
+    * [[Script Structure - markdown]]
     * [[System Architecture]]
 * Project of docoGen
     * [[Tools]]
