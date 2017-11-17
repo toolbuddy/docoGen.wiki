@@ -1,4 +1,3 @@
-# docoGen Script Structure
 - [Overview](#overview)
 - [Main Structure of .docogen](https://github.com/toolbuddy/docogen/wiki/About-.docogen#main-structure-of-docogen)
 - [Optional(Extendable) Structure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#optional-structure)
@@ -21,7 +20,10 @@
 
 # Overview
 * docoGen structure is formed by `JSON`, and has its special file extension called `.docogen`
+* Simply can separate to 2 parts: `Main Structure` and `Optional Structure` 
+* And we will discuss each part in the following chapter.
 ```js
+// The entire docoGen look like this:
 {
     title: ... ,
     options: ...,
