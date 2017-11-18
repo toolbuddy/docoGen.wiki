@@ -40,6 +40,7 @@
 ## Detail of article
 * This part will using simple example to demonstrate
 * To guide the users how to write the markdown format in docoGen.
+* The last part will also demonstrate how to use multiple content block, and append subarticle!
 
 > Notice!
 > The format with name:value, the delimiter `:` can't have any blank/space !
