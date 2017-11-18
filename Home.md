@@ -1,5 +1,5 @@
 # What is docoGen?
-docoGen is an open source project for convenient and widely used in document generation. Just write down your content in JSON format, then it will generate the general format, e.g., PDF for LaTex or web page.
+docoGen is an open source project for convenient and widely used in document generation. Just write down your content in `JSON`/`markdown` format, then it will generate the general format, e.g., PDF for LaTex or web page.
 
 # What can docoGen do?
 - User only need to write the configure files(`*.docogen`), and then the `docogen` program will gather all and parse to `latex`, `md`, even `website` for your project/product.
