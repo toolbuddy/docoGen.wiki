@@ -190,6 +190,8 @@
 
 ### code
 - support 2 type of format, if you want to include a large example, you can use `src` field; And if you just want to show a small instance, you can use `raw` field. (See the example down below)
+- after `0.1.3`, relative code file path is available!
+- **Reminder:** default value of `flag` is `rel` (relative)!
 ```
 {
     name: "content title",
@@ -206,6 +208,13 @@
              lang: "your language (e.g. C, C++, matlab, ... etc)",
              caption: "your caption about the following instance",
              raw: "put your code content directly"
+        },
+        { 
+             // Type 3 (relative usage)
+             lang: "your language (e.g. C, C++, matlab, ... etc)",
+             flag: "rel"
+             caption: "your caption about the following instance",
+             src: "the relative path to your code"
         },
         { ... }
     ]
