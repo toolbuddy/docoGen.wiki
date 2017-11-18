@@ -129,7 +129,7 @@
 ```
 
 ### `code`
-* Reminder: `src` now only support absolute path.
+* now support both relative and absolute path!
 ```markdown
 - article
     - title:Code format demo
@@ -144,8 +144,13 @@
                 - raw:#include<stdio.h>\n\nint main(){\n\treturn 0;\n}\n
             - block
                 - lang:Python
+                - flag:rel
                 - caption:Simple Demo Python program
-                - src:/home/kevin/workspace/docoGen/test/code/example.py
+                - src:../code/example.py
+            - block
+                - lang:C
+                - caption:Absolute Example
+                - src:<your absolute file path!>
 ```
 ### `figure (inside mode)`
 ```markdown
