@@ -9,11 +9,11 @@
         - [text](https://github.com/toolbuddy/docogen/wiki/About-.docogen#text)
         - [list](https://github.com/toolbuddy/docogen/wiki/About-.docogen#list)
         - [table](https://github.com/toolbuddy/docogen/wiki/About-.docogen#table)
-        - [formula(inside, in `data` section)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
+        - [formula](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
         - [code](https://github.com/toolbuddy/docogen/wiki/About-.docogen#code)
-        - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
+        - [figure(inside, in `data` section)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
         - [web-restful-api](https://github.com/toolbuddy/docogen/wiki/About-.docogen#web-restful-api)
-        - [figure(outside)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure-outside)
+        - [figure(outside, in same layer with `data` section)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure-outside)
         - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
 ---
