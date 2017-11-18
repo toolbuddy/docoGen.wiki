@@ -9,12 +9,12 @@
         - [text](https://github.com/toolbuddy/docogen/wiki/About-.docogen#text)
         - [list](https://github.com/toolbuddy/docogen/wiki/About-.docogen#list)
         - [table](https://github.com/toolbuddy/docogen/wiki/About-.docogen#table)
-        - [formula](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
+        - [formula(inside, in `data` section)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#formula)
         - [code](https://github.com/toolbuddy/docogen/wiki/About-.docogen#code)
         - [figure](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure)
         - [web-restful-api](https://github.com/toolbuddy/docogen/wiki/About-.docogen#web-restful-api)
-    - [figure(outside)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure-outside)
-    - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
+        - [figure(outside)](https://github.com/toolbuddy/docogen/wiki/About-.docogen#figure-outside)
+        - [subarticle](https://github.com/toolbuddy/docogen/wiki/About-.docogen#subarticle)
 
 ---
 ---
@@ -24,6 +24,7 @@
 * Lately before version `0.1.0`, we support `markdown` format to generate LaTeX, too!
 * Simply can separate to 2 parts: `Main Structure` and `Optional Structure` 
 * And we will discuss each part in the following chapter.
+* Complete demonstration goes [here](https://github.com/toolbuddy/docoGen/tree/master/test/script).
 ```js
 // The entire docoGen look like this:
 {
@@ -102,7 +103,7 @@
 * Each `article` element will store the main data/info object in `content` field.
 * Have `name` field to specify the title of this content.
 * And put the data object into `data` field, using `type` field to decide which storage format of `data` field would be.
-* Next, we will discuss `type` of content.
+* Next, we will discuss `type` of `data` in each content.
 ### none
 * `none`: only enlarge the `name` field, and then append the `data[...].info`(text) ( in `data`(array) ) under this title.
 ```js
