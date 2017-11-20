@@ -1,4 +1,4 @@
-[中文文檔](#首頁)
+[中文文檔](https://github.com/toolbuddy/docoGen/wiki/%E4%B8%AD%E6%96%87-wiki-%E9%A0%81%E9%9D%A2)
 
 # What is docoGen?
 docoGen is an open source project for convenient and widely used in document generation. Just write down your content in `JSON`/`markdown` format, then it will generate the general format, e.g., PDF for LaTex or web page.
