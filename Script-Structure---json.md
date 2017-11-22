@@ -96,7 +96,7 @@
 * Title of this article.
 ## priority
 * Because we support user using multiple docogen files at once, so we create priority to represent the order of article.
-* The priority order can range from negative number to positive number, any number you pick, the docoGen will sort them by priority. (from positive to negative)
+* The priority order can range from negative number to positive number, any number you pick, the docoGen will sort them by priority. (from negative to positive)
 
 ***
 
