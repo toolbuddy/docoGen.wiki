@@ -23,13 +23,13 @@
 ---
 
 # 架構概觀
-* docoGen structure is formed by `JSON`, and has its special file extension called `.docogen`
-* Lately before version `0.1.0`, we support `markdown` format to generate LaTeX, too!
-* Simply can separate to 2 parts: `Main Structure` and `Optional Structure` 
-* And we will discuss each part in the following chapter.
-* Complete demonstration goes [here](https://github.com/toolbuddy/docoGen/tree/master/test/script).
+* docoGen 的架構是由 `JSON` 格式所構成，並且其副檔名為 `.docogen`
+* 而在版本 `0.1.0` 以後，系統上可支援 `markdown` 格式來做腳本格式支援
+* docoGen 可以分為兩個部份： `主要部份` 以及 `可延展部份`
+    * 後面部份會為這些做詳細的介紹
+* 完整的展示[連結](https://github.com/toolbuddy/docoGen/tree/master/test/script)
 ```js
-// The entire docoGen look like this:
+// docoGen 的大架構如下：
 {
     title: ... ,
     options: ...,
@@ -40,22 +40,24 @@
 ```
 
 # 主要部份
-- If you have multiple docogen files, only one file need to include this structure.
-- Elements of Main structure
-    - `title`: the big title of generated paper.
-    - `options`: some optional configuration of generating work.
-        - `type`: the type of LaTeX paper.
+* 若你有***多個*** docogen 腳本檔案，則只需要有一個俱備這個部份即可
+* 主要項目有：
+    * `title`：整個文件的開頭標題
+    * `options`：其他的一些對於文件的 config 設定
+        * `type`： LaTeX document type. 目前支援有 `article`、`report`、`IEEEtran`、`proc`
+        * `version`：（可有可無）此文件版本號
     ```js
     {
     ...
-        /* only used in LaTeX */
+        title: "My Title",
         options: {
-            type: "article"
+            type: "article",
+            version: "0.0.1"
             , ...
         }
     }
     ```
-    - `author`: the author/collaborator of this paper.
+    - `author`: 該文件的作者，以及共同作者欄位（支援多個欄位）
     ```js
     {
     ...
@@ -69,7 +71,7 @@
         ]
     }
     ```
-    - `abstract`: some words/sentences of this paper.
+    - `abstract`: 開頭的簡介部份，採用 string array 的方式做使用
     ```js
     {
     ...
@@ -81,60 +83,66 @@
         ]
     }
     ```
-    - `article[optional]`
-    - `reference[optional]`
+    - `article[optional]`：可延展的部份，數量不限，看使用者做加減（下面有詳細介紹）
+    - `reference[optional]`：為 LaTeX 之後 Reference （a.k.a 延伸閱讀）地方
 
 # 可延展部份
-- Those elements can be placed at any docogen file under your project.
-- When using module `docogen` to generate document page/pdf, the docogen system will collect and merge all the docogen files, and using `priority` in your `article` to sort those merged article.
-- Elements of Optional structure
-    - `article`: different kinds of content.
-    - `reference`: using `\\cite{...(reference_name)}` in the content and then can use reference! And you can put your reference in any docogen file.
+* 這些腳本內容跟上面不一樣，只有`article`存在
+* 可以隨便放在目標資料夾底下的任何位置（比如想針對每個專案內資料夾做說明，可以放在該資料夾底下）
+* 當你使用 docoGen 來產生 LaTeX 文件檔時，docoGen 會去收集位於目標專案資料夾下收集所有的 `.docogen` 檔案，並且可以依據 docogen
+ 檔案裏面的 article 做合併；而由於這些分檔都是可延展部份，所以只有 article 這一個 array object 存在，docoGen 會依據該 article 的 priority 做***排序***，讓最後的文本可以依據你想要的模式來做排序
+* 可延展部份的項目有：
+    - `article`: 為 array object，裝有多個文件檔
+    - `reference`: 使用 LaTeX 格式 `\\cite{...(reference_name)}` 在一般的字串中，便可以再文本中做到 LaTeX 支援的 cite 的功能！而 cite 的內容就放在這個部份（可以隨便放，之後也都會合併在一起）
 
 # 詳細功能介紹
-* In this section, we will show you the functionality of each field in docogen.
-* And it will continuously being modified, updated.
+* 在這個部份，我們會展示 `docogen` 的詳細內容
+* 並且隨著 docoGen 的更新，會持續更新再這裡
 ## title
-* Title of this article.
+* 每個文章的開頭標題
 ## priority
-* Because we support user using multiple docogen files at once, so we create priority to represent the order of article.
-* The priority order can range from negative number to positive number, any number you pick, the docoGen will sort them by priority. (from positive to negative)
+* 前面提到的，由於支援分檔，所以提供一個可以讓使用者對不同文章做到排序的功能
+* 而 priority 的大小可以從負整數到正整數，不管如何，排序會從小排到大
 
 ***
 
 ## content
-* Each `article` element will store the main data/info object in `content` field.
-* Have `name` field to specify the title of this content.
-* And put the data object into `data` field, using `type` field to decide which storage format of `data` field would be.
-* Next, we will discuss `type` of `data` in each content.
+* 每個 `article` 的 element 接會儲存其內容再這個項目，為 array object
+* 透過 field `name` 來指定此 content 的標題
+* 並且把主要內容存在 field `data` 的 array object 中（所以 data 內都為相同的格式）
+* 由 field `type` 來指定該 data 內的格式
+* 接下來就詳細介紹 type 的種類：
 ### none
-* `none`: only enlarge the `name` field, and then append the `data[...].info`(text) ( in `data`(array) ) under this title.
+* `none`: 單純做文字的增加
 ```js
 // content with "none"
 {
     name: "content title",
     type: "none",
     data: [
-        { info: "your word here" }
+        { info: "your word here" },
+        { info: "..." }, ...
     ]
 }
 ```
 ### text
-* `text`: Treat as unordered list in LaTeX, and each `data[...].info` equal to an item in this part of content.
+* `text`: 為 unordered list 的格式，每個於 data 中的 element 都會是一個 unordered list item
 ```js
-// content with "text" (almost same as "none" type)
+// content with "text" (格式與 none type 相同)
 {
     name: "content title",
     type: "text",
     data: [
-        { info: "your word here" }
+        { info: "your word here" },
+        { info: "..." }, ...
     ]
 }
 ```
 ### list
-* `list`: here comes the format of list 
-     * Each `name` represent as one item of list, and in the same array will in same layer of list structure.
-     * If one list item have the subitems of it, just using the same structure in `subitems`. Otherwise, don't need to add `subitems` field.
+* `list`: 支援 list 格式
+     * 每個 `name` 欄位表示 list 的內容
+     * 同一層 array 的 element 為同一層的 list
+     * 若要在某個 list 加上子項目，則使用 `subitems` 的 array object 來加入一層子項目；若沒有的話，則可以不需要加這項 `subitmes` 欄位
      * e.g. 
      ```
      {
