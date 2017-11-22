@@ -153,12 +153,11 @@
      }
      ```
 ### table
-- using our table style. 
-- the necessary attributes:
-    - column name
-    - colum size(by the length of data)
-    - tablen title
-    - each column value(array)
+- 這邊是***表格***的使用，而使用方式為 docoGen 自訂義的方式
+- 必要的欄位有：
+    - column 名稱
+    - table 名稱
+    - 每個 column 的值
 ```
 {
     name: "content title",
@@ -174,12 +173,13 @@
 ```
 
 ### formula
-- support `info`, `inline`, `display` and `equation` 4 categories.
-    - `info`: normal words
-    - `inline`: inline mode of mathematic representation.
-    - `display`: display mode of mathematic representation.
+- 為***數學式***的支援
+- 目前支援 4 種類型的表示方式：
+    - `info`: 穿插在數學式中的文字
+    - `inline`: inline 模式的數學表示；不換行，直接貼在文字後面的數學式
+    - `display`: display 模式的數學表示；會獨立一行，並採全欄位佔據呈獻
     - `equation`: enclose by {equation} tag.
-- you can also merge those field together (any combination with 4 type) within one block, and it will be in the order of `info` -> `inline` -> `display` -> `equation`.
+- 你也可以把 4 種同時寫在同一個 element 裡頭，則轉換時會採 `info` -> `inline` -> `display` -> `equation` 的順序做排序
 ```
 {
     name: "content title",
@@ -199,9 +199,12 @@
 ```
 
 ### code
-- support 2 type of format, if you want to include a large example, you can use `src` field; And if you just want to show a small instance, you can use `raw` field. (See the example down below)
-- after `0.1.3`, relative code file path is available!
-- **Reminder:** default value of `flag` is `rel` (relative)!
+* 為***程式碼***展示的支援，可以使用 2 種方式做引入程式碼的動作：
+    * 假如想使用檔案，則可以用 `src` 的欄位來指定檔案
+        * 透過欄位 `flag` 來做 `src` 是否為相對(`rel`)、絕對(`abs`)路徑
+    * 若只是想單純秀一段程式碼，則可以使用 `raw` 的欄位來直接加入程式碼片段 (範例如下)
+- 版本 `0.1.3` 後， `src` 也可以使用相對路徑做檔案引入！
+- **注意**： `flag` 的預設值為 `rel` (relative)
 ```
 {
     name: "content title",
