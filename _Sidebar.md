@@ -20,7 +20,7 @@ English
     * [[Contact us]]
     * [[FAQ]]
 
-Chinese
+繁體中文
 ---
 * [[首頁]]
 * 系統相依性
