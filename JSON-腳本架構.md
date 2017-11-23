@@ -234,13 +234,20 @@
 }
 ```
 ### figure
-* This `figure`(array) field let you put your image/figure to support your thesis/argument.
-* Absolutive/Relative Support. (On windows, pdfLaTeX need absolutive path; So in docoGen engine, we will do that for you)
-* flag: `rel/abs`
-* Need to set the flag (default value is `rel`, if this field left blank)
-    * If flag is `abs`, we will directly use the `path` (without path resolving)
-    * If flag is `rel`, we will ***base on the script location*** and do the path resolving.
-* The format have:
+* 這個 figure 是放在 content 內的部份，另外還有跟 content 同一層的（提供給 `article` 做使用的），提高對於圖片排版需求
+* 一樣為 array object，可以放多張圖片
+* 支援***相對/絕對***路徑（在 Window 上的 LaTeX 在沒有其他 package 的幫忙下必須使用絕對路徑，所以我後來提供了轉換，讓使用者可以依據**圖片相對於目前 `.docogen` 的相對位置**來做相對路徑的加入）
+* 使用旗標 flag 來做選擇，可以讓你指定要絕對路徑還是相對，其值有: `rel/abs` 兩種
+    * flag 的預設值是 `rel`（如果留空的話就會是這個值）
+        * 若 flag=`abs`, 我們則會直接使用 `path` 裏面的地址
+        * 若 flag=`rel`, 我們則會**依據目前使用到的這隻文檔的位置**下去做相對轉絕對的路徑轉換
+* 總共的項目有
+    * `path`：圖片路徑位置
+    * `flag`：上述提到的旗標
+    * `align`：圖片對齊功能（ 建議使用 `center` 即可 ）
+    * `size`：圖片大小（ 最佳排版大小:0.5~0.7 ）
+    * `caption`：圖片底下的說明文字 
+* 格式如下:
 ```
 {
     name: "title image/figure",
@@ -258,7 +265,14 @@
 ```
 
 ### web-restful-api
-* Web extension support
+* 特化部份，為 restful api 格式的簡單支援
+* method: API 的 method
+* usage: API 的功能
+* url: API 的 URL 呼叫方式
+* description: 關於這部份 API 功能的詳細介紹
+* field: URL 使用到的參數
+* error: 當錯誤發生時，會出現的錯誤訊息
+* success: 當成功呼叫時，會出現的成功訊息
 ```
 {
     name: "Restful api support",
@@ -280,7 +294,8 @@
 ***
 
 ## figure (outside)
-* Same functionality as the figure inside content.
+* 和剛剛上面提過的 content 內部的格式相同，唯一不同的地方是這裡是跟 content 位在同一層；
+* 內部的 figure 可以讓內文在講述時，可以有圖片穿雜； 而外部圖片則是原本舊有的設計，選擇讓兩者同時並存，提高彈性
 ```
 {
     ...
@@ -297,5 +312,7 @@
 ```
 
 ## subarticle
-* If your article still want to discuss more deeper, then just add the same structure introduced above in this field, and the docogen will put it into subsection and go on.
-* subarticle of subarticle is available too!
+* 如果一篇文章還想繼續做進一步討論，則可以用 `subarticle` 繼續做延伸
+* 這部份會依據現在的 `article` 的標號做延伸（比如： 目前是 chapter 1, 則他的 subarticle 就是 1-1，以此類推）
+* 為一個巢狀架構（目前的設計可以完美到 3 層的巢狀），可以在 subarticle 中再加入 subarticle 做繼續延伸！
+
